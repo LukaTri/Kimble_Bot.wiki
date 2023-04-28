@@ -9,3 +9,5 @@ To create a new state, follow this code structure:
 
 </group_state>
 ```
+
+In order to get the radian values, you can use MoveIt! to obtain the degrees, then manually convert those degrees into radians.
