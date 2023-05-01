@@ -40,7 +40,7 @@ Kimble bot has Python 3.8.10. You can view the version of Python by running this
 # Connecting to Kimble Bot
 When you want to connect to Kimble, you can use this command:
 
-```[LocalPC]$ ssh administrator@cpr-dd100-10000031```
+```[LocalPC]$ ssh administrator@kimble```
 
 Or you can use this Alias that I made:
 ```[LocalPC]$ connect_dingo```
@@ -78,7 +78,7 @@ This also allows RViz to appropriately generate the arm onto the robot model.
 ## Declaring Kimble Bot as ROS Master
 Anytime you want to interact with Kimble Bot from the local computer, you will have to run this command in order to communicate with Kimble Bot ROS hardware:
 
-```[LocalPC]$ export ROS_MASTER_URI=http://cpr-dd100-10000031:11311```
+```[LocalPC]$ export ROS_MASTER_URI=http://kimble:11311```
 
 This is called 'declaring the robot as master' (Yes, I know. Master terminology was deprecated in ROS2) You will have to do this with every new terminal session. Yes, this means every new terminal tab you create too.
 
